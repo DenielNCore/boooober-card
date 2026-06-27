@@ -95,6 +95,16 @@
         display: block;
       }
 
+      .tile.friends img {
+        height: auto;
+        object-fit: fill;
+        background: transparent;
+      }
+
+      .tile.slavik img {
+        object-fit: fill;
+      }
+
       .tile p {
         margin: 0;
         padding: 10px;
@@ -136,6 +146,10 @@
         .tile img {
           height: 220px;
         }
+
+        .tile.friends img {
+          height: auto;
+        }
       }
     </style>
   </head>
@@ -163,7 +177,8 @@
             <li><strong>Котусі:</strong> домашні зірки та генератори мімімішності 🐾</li>
             <li><strong>Друзі:</strong> можливо, теж у топі твоїх улюбленців 😄</li>
             <li><strong>Славік:</strong> окрема легенда цього всесвіту 🤝</li>
-            <li><strong>Робота:</strong> твоя суперсила і режим "давай ще" 💻</li>
+            <li><strong>Робота:</strong> по суті другий дім 💻</li>
+            <li><strong>Болдерінг:</strong> десь 3 чи 4 любов, що можна і на мишу згоняти 🧗</li>
             <li><strong>Падл і їжа:</strong> ну, не все ж у цьому житті має бути фаворитом 😅</li>
             <li><strong>Настрій:</strong> завжди за хороші новини для України 🇺🇦</li>
           </ul>
@@ -181,12 +196,12 @@
               <p>Котусі - пухнасті керівники домашнього щастя.</p>
             </figure>
 
-            <figure class="tile">
+            <figure class="tile friends">
               <img src="./src/friends.jpeg" alt="Друзі" />
               <p>Друзі - навіть якщо їх згенерував ШІ.</p>
             </figure>
 
-            <figure class="tile">
+            <figure class="tile slavik">
               <img src="./src/slavik.jpeg" alt="Славік" />
               <p>Славік - той, без кого історії були б не такі епічні.</p>
             </figure>
