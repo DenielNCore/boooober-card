@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>З Днем народження, Микито!</title>
+    <style>
+      :root {
+        --bg: #0f172a;
+        --card: #111827;
+        --text: #e5e7eb;
+        --muted: #94a3b8;
+        --accent: #f59e0b;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        background: radial-gradient(circle at top, #1e293b, var(--bg));
+        color: var(--text);
+      }
+
+      .page {
+        padding: 16px;
+        max-width: 980px;
+        margin: 0 auto;
+      }
+
+      .card {
+        background: color-mix(in oklab, var(--card), black 8%);
+        border: 1px solid #334155;
+        border-radius: 18px;
+        overflow: hidden;
+      }
+
+      .hero {
+        position: relative;
+      }
+
+      .hero img {
+        width: 100%;
+        display: block;
+        aspect-ratio: 4 / 3;
+        object-fit: cover;
+      }
+
+      .badge {
+        position: absolute;
+        left: 12px;
+        bottom: 12px;
+        background: rgba(15, 23, 42, 0.8);
+        border: 1px solid rgba(245, 158, 11, 0.6);
+        color: #fff;
+        padding: 6px 10px;
+        border-radius: 999px;
+        font-size: 14px;
+      }
+
+      .content {
+        padding: 16px;
+      }
+
+      h1 {
+        margin: 0 0 10px;
+        font-size: 28px;
+        line-height: 1.2;
+      }
+
+      p {
+        margin: 0 0 12px;
+        color: var(--muted);
+        line-height: 1.5;
+      }
+
+      .grid {
+        display: grid;
+        gap: 12px;
+      }
+
+      .tile {
+        background: #0b1220;
+        border: 1px solid #233248;
+        border-radius: 14px;
+        overflow: hidden;
+      }
+
+      .tile img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+        display: block;
+      }
+
+      .tile p {
+        margin: 0;
+        padding: 10px;
+        color: #cbd5e1;
+        font-size: 14px;
+      }
+
+      .facts {
+        margin-top: 8px;
+        padding-left: 18px;
+      }
+
+      .facts li {
+        margin-bottom: 8px;
+        color: #d1d5db;
+      }
+
+      .facts strong {
+        color: var(--accent);
+      }
+
+      @media (min-width: 720px) {
+        .page {
+          padding: 28px;
+        }
+
+        .content {
+          padding: 24px;
+        }
+
+        h1 {
+          font-size: 40px;
+        }
+
+        .grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .tile img {
+          height: 220px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <article class="card">
+        <section class="hero">
+          <img src="./src/main.jpg" alt="Микита усміхається" />
+          <span class="badge">Сьогодні твій день, Микито 🎉</span>
+        </section>
+
+        <section class="content">
+          <h1>З Днем народження, Микито Слободяне!</h1>
+          <p>
+            Бажаємо тобі здоров'я, натхнення і сил на всі твої масштабні ідеї. Ти вмієш
+            багато працювати, заряджати оточення енергією і тримати курс на великі перемоги.
+          </p>
+          <p>
+            І так, ми знаємо: серце в тебе велике - найбільше для твоєї дружини Марічки,
+            для ваших неймовірних котиків, для друзів і для веселих історій зі Славіком.
+          </p>
+
+          <ul class="facts">
+            <li><strong>Марічка:</strong> любов життя і головна муза 💛</li>
+            <li><strong>Котусі:</strong> домашні зірки та генератори мімімішності 🐾</li>
+            <li><strong>Друзі:</strong> можливо, теж у топі твоїх улюбленців 😄</li>
+            <li><strong>Славік:</strong> окрема легенда цього всесвіту 🤝</li>
+            <li><strong>Робота:</strong> твоя суперсила і режим "давай ще" 💻</li>
+            <li><strong>Падл і їжа:</strong> ну, не все ж у цьому житті має бути фаворитом 😅</li>
+            <li><strong>Настрій:</strong> завжди за хороші новини для України 🇺🇦</li>
+          </ul>
+        </section>
+
+        <section class="content">
+          <div class="grid">
+            <figure class="tile">
+              <img src="./src/maria.jpeg" alt="Марічка" />
+              <p>Марічка - любов, підтримка і натхнення.</p>
+            </figure>
+
+            <figure class="tile">
+              <img src="./src/cats.jpeg" alt="Котики" />
+              <p>Котусі - пухнасті керівники домашнього щастя.</p>
+            </figure>
+
+            <figure class="tile">
+              <img src="./src/friends.jpeg" alt="Друзі" />
+              <p>Друзі - навіть якщо їх згенерував ШІ.</p>
+            </figure>
+
+            <figure class="tile">
+              <img src="./src/slavik.jpeg" alt="Славік" />
+              <p>Славік - той, без кого історії були б не такі епічні.</p>
+            </figure>
+          </div>
+        </section>
+      </article>
+    </main>
+  </body>
+</html>
+

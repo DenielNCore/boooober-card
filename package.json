@@ -1,10 +1,11 @@
 {
   "name": "mykyta-card",
   "version": "1.0.0",
-  "description": "",
+  "description": "Mobile-first birthday card website for Mykyta Slobodyan",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node index.js",
+    "test": "node test.js"
   },
   "private": true
 }
